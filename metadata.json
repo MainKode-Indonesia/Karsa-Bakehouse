@@ -1,0 +1,6 @@
+{
+  "name": "Karsa Bakehouse",
+  "description": "Toko roti dan kue artisan online dengan keranjang belanja, pembayaran QRIS dan transfer bank, pelacakan pesanan real-time, program loyalitas, notifikasi WhatsApp otomatis, serta dasbor analitik admin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
